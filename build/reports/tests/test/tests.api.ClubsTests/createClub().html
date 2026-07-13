@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - createClub()</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../index.html">all</a> &gt; 
+<a class="breadcrumb" href="index.html">tests.api.ClubsTests</a> &gt; 
+<span class="breadcrumb">createClub()</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="failureGroup" href="#">Gradle Test Run :test</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :test</h2>
+<h1>Cоздание клуба</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+<li>
+<a class="" href="#">standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">1</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">7.441s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox failures successRate">
+<div class="percent">0%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="result-details">
+<h3>Failure details</h3>
+<span class="code">
+<pre id="root-0-test-failure-createClub()">org.opentest4j.AssertionFailedError: 
+expected: &quot;NEWbookTitle4589&quot;
+ but was: &quot;NEWbookTitle5604&quot;
+	at tests.api.ClubsTests.lambda$createClub$0(ClubsTests.java:37)
+	at io.qameta.allure.Allure.lambda$step$0(Allure.java:112)
+	at io.qameta.allure.Allure.lambda$step$1(Allure.java:126)
+	at io.qameta.allure.Allure.step(Allure.java:180)
+	at io.qameta.allure.Allure.step(Allure.java:124)
+	at io.qameta.allure.Allure.step(Allure.java:111)
+	at tests.api.ClubsTests.createClub(ClubsTests.java:36)
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-failure-createClub()">Copy</button>
+</span>
+</div>
+</div>
+</div>
+<div class="tab">
+<h2>standard output</h2>
+<span class="code">
+<pre id="root-0-test-stdout-createClub()">Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/auth/token/
+Proxy:			&lt;none&gt;
+Request params:	&lt;none&gt;
+Query params:	&lt;none&gt;
+Form params:	&lt;none&gt;
+Path params:	&lt;none&gt;
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		&lt;none&gt;
+Multiparts:		&lt;none&gt;
+Body:
+{
+    &quot;username&quot;: &quot;qaguru88888&quot;,
+    &quot;password&quot;: &quot;qaguru123&quot;
+}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Sun, 12 Jul 2026 21:10:03 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 491
+Connection: keep-alive
+Vary: Accept, origin
+Allow: POST, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    &quot;refresh&quot;: &quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NTk2NDIwMywiaWF0IjoxNzgzODkwNjAzLCJqdGkiOiJjMTAxOTRjNmFkNzQ0MDkzYjI0ODVmMWM1OTE2NGI0MiIsInVzZXJfaWQiOjI2NzR9.G3YxqQqdFWMJbtKtQ1b2hZ_QIRyJBjSz9EtZkiaexr0&quot;,
+    &quot;access&quot;: &quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NDk1NDAzLCJpYXQiOjE3ODM4OTA2MDMsImp0aSI6IjJhMTc5NDI3MjIyYjQ4NjRiZmM3OTg4NWNhNGRlMGNkIiwidXNlcl9pZCI6MjY3NH0.dFHDEwWNpwOcbNxAiYzDfzUF3-NoE62V1DyHNMt4xFM&quot;
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/clubs/
+Proxy:			&lt;none&gt;
+Request params:	&lt;none&gt;
+Query params:	&lt;none&gt;
+Form params:	&lt;none&gt;
+Path params:	&lt;none&gt;
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NDk1NDAzLCJpYXQiOjE3ODM4OTA2MDMsImp0aSI6IjJhMTc5NDI3MjIyYjQ4NjRiZmM3OTg4NWNhNGRlMGNkIiwidXNlcl9pZCI6MjY3NH0.dFHDEwWNpwOcbNxAiYzDfzUF3-NoE62V1DyHNMt4xFM
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		&lt;none&gt;
+Multiparts:		&lt;none&gt;
+Body:
+{
+    &quot;bookTitle&quot;: &quot;NEWbookTitle5604&quot;,
+    &quot;bookAuthors&quot;: &quot;NEWbookAuthors&quot;,
+    &quot;publicationYear&quot;: 1990,
+    &quot;description&quot;: &quot;NEWdescription&quot;,
+    &quot;telegramChatLink&quot;: &quot;https://t.me/ams_simferopol/486865&quot;
+}
+HTTP/1.1 201 Created
+Server: nginx/1.24.0 (Ubuntu)
+Date: Sun, 12 Jul 2026 21:10:04 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 281
+Connection: keep-alive
+Vary: Accept, origin
+Allow: GET, POST, HEAD, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    &quot;id&quot;: 881,
+    &quot;bookTitle&quot;: &quot;NEWbookTitle5604&quot;,
+    &quot;bookAuthors&quot;: &quot;NEWbookAuthors&quot;,
+    &quot;publicationYear&quot;: 1990,
+    &quot;description&quot;: &quot;NEWdescription&quot;,
+    &quot;telegramChatLink&quot;: &quot;https://t.me/ams_simferopol/486865&quot;,
+    &quot;owner&quot;: 2674,
+    &quot;members&quot;: [
+        2674
+    ],
+    &quot;reviews&quot;: [
+        
+    ],
+    &quot;created&quot;: &quot;2026-07-12T21:10:04.936532Z&quot;,
+    &quot;modified&quot;: null
+}
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-createClub()">Copy</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.3.0</a> at 13 июл. 2026 г., 00:10:05</p>
+</div>
+</div>
+</body>
+</html>
