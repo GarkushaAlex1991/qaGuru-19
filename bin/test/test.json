@@ -1,0 +1,25 @@
+{
+  "data": {
+    "folderName": "INBOX",
+    "chain": true,
+    "imapFilter": null,
+    "imapSearch": {
+      "searchBy": [
+        "from"
+      ],
+      "folder": "CURRENT",
+      "searchQuery": "anastasiya c",
+      "from": null,
+      "to": null
+    },
+    "navigation": {
+      "total": 43,
+      "page": 0,
+      "itemsOnPage": 50,
+      "sort": {
+        "sort": "date",
+        "dir": "desc"
+      }
+    }
+  }
+}
