@@ -1,10 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="tests.api.ClubsTests" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-07-12T21:09:58.029Z" hostname="DESKTOP-130O9MB" time="7.707">
+<testsuite name="tests.api.ClubsTests" tests="5" skipped="0" failures="3" errors="0" timestamp="2026-07-15T19:05:35.458Z" hostname="DESKTOP-130O9MB" time="21.121">
   <properties/>
-  <testcase name="Cоздание клуба" classname="tests.api.ClubsTests" time="7.441">
-    <failure message="org.opentest4j.AssertionFailedError: &#13;&#10;expected: &quot;NEWbookTitle4589&quot;&#13;&#10; but was: &quot;NEWbookTitle5604&quot;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
-expected: &quot;NEWbookTitle4589&quot;
- but was: &quot;NEWbookTitle5604&quot;
+  <testcase name="Получение клуба по id" classname="tests.api.ClubsTests" time="9.142">
+    <failure message="org.opentest4j.AssertionFailedError: &#13;&#10;expected: &quot;66&quot;&#13;&#10; but was: 66" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: &quot;66&quot;
+ but was: 66
+	at tests.api.ClubsTests.lambda$readClub$1(ClubsTests.java:58)
+	at io.qameta.allure.Allure.lambda$step$0(Allure.java:112)
+	at io.qameta.allure.Allure.lambda$step$1(Allure.java:126)
+	at io.qameta.allure.Allure.step(Allure.java:180)
+	at io.qameta.allure.Allure.step(Allure.java:124)
+	at io.qameta.allure.Allure.step(Allure.java:111)
+	at tests.api.ClubsTests.readClub(ClubsTests.java:57)
+</failure>
+  </testcase>
+  <testcase name="Обновление клуба - Patch" classname="tests.api.ClubsTests" time="3.545"/>
+  <testcase name="Cоздание клуба" classname="tests.api.ClubsTests" time="1.554">
+    <failure message="org.opentest4j.AssertionFailedError: &#13;&#10;expected: &quot;NEWbookTitle1494&quot;&#13;&#10; but was: &quot;NEWbookTitle9134&quot;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: &quot;NEWbookTitle1494&quot;
+ but was: &quot;NEWbookTitle9134&quot;
 	at tests.api.ClubsTests.lambda$createClub$0(ClubsTests.java:37)
 	at io.qameta.allure.Allure.lambda$step$0(Allure.java:112)
 	at io.qameta.allure.Allure.lambda$step$1(Allure.java:126)
@@ -12,6 +26,24 @@ expected: &quot;NEWbookTitle4589&quot;
 	at io.qameta.allure.Allure.step(Allure.java:124)
 	at io.qameta.allure.Allure.step(Allure.java:111)
 	at tests.api.ClubsTests.createClub(ClubsTests.java:36)
+</failure>
+  </testcase>
+  <testcase name="Удаление клуба" classname="tests.api.ClubsTests" time="3.162"/>
+  <testcase name="Обновление клуба - Put" classname="tests.api.ClubsTests" time="3.54">
+    <failure message="java.lang.AssertionError: 1 expectation failed.&#10;Expected status code &lt;200&gt; but was &lt;400&gt;.&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;400&gt;.
+
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:516)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:714)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:139)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:344)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:147)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at clients.ApiClubClient.update_Put(ApiClubClient.java:68)
+	at tests.api.ClubsTests.updateClub_Put(ClubsTests.java:111)
 </failure>
   </testcase>
   <system-out><![CDATA[Request method:	POST
@@ -32,7 +64,7 @@ Body:
 }
 HTTP/1.1 200 OK
 Server: nginx/1.24.0 (Ubuntu)
-Date: Sun, 12 Jul 2026 21:10:03 GMT
+Date: Wed, 15 Jul 2026 19:05:41 GMT
 Content-Type: application/json; charset=utf-8
 Content-Length: 491
 Connection: keep-alive
@@ -44,8 +76,61 @@ Referrer-Policy: same-origin
 Cross-Origin-Opener-Policy: same-origin
 
 {
-    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NTk2NDIwMywiaWF0IjoxNzgzODkwNjAzLCJqdGkiOiJjMTAxOTRjNmFkNzQ0MDkzYjI0ODVmMWM1OTE2NGI0MiIsInVzZXJfaWQiOjI2NzR9.G3YxqQqdFWMJbtKtQ1b2hZ_QIRyJBjSz9EtZkiaexr0",
-    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NDk1NDAzLCJpYXQiOjE3ODM4OTA2MDMsImp0aSI6IjJhMTc5NDI3MjIyYjQ4NjRiZmM3OTg4NWNhNGRlMGNkIiwidXNlcl9pZCI6MjY3NH0.dFHDEwWNpwOcbNxAiYzDfzUF3-NoE62V1DyHNMt4xFM"
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjIxNTk0MSwiaWF0IjoxNzg0MTQyMzQxLCJqdGkiOiI3Mzg1YjIzODg1ZGQ0YjdjYTZhNzI0YTEwNzljMjNiNiIsInVzZXJfaWQiOjI2NzR9.12BbZtUe61OlfJxOjBoJ3Zubw22PI_6ls6XVK_mWFXU",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQxLCJpYXQiOjE3ODQxNDIzNDEsImp0aSI6IjJlYzBjM2UxNTNiNzQxNDk5MjU3NGY5MmUwNzljMTY3IiwidXNlcl9pZCI6MjY3NH0.wLvItXZ5NLulvApwxJe0ovH-XC-1FkGyJtyAOsVjaBY"
+}
+Request method:	GET
+Request URI:	https://book-club.qa.guru/api/v1/clubs/66
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=66
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQxLCJpYXQiOjE3ODQxNDIzNDEsImp0aSI6IjJlYzBjM2UxNTNiNzQxNDk5MjU3NGY5MmUwNzljMTY3IiwidXNlcl9pZCI6MjY3NH0.wLvItXZ5NLulvApwxJe0ovH-XC-1FkGyJtyAOsVjaBY
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "NEWbookTitle1209",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865"
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/auth/token/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "qaguru88888",
+    "password": "qaguru123"
+}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:46 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 491
+Connection: keep-alive
+Vary: Accept, origin
+Allow: POST, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjIxNTk0NiwiaWF0IjoxNzg0MTQyMzQ2LCJqdGkiOiI2YmEzODA3NGM5MGY0NjRjYWNjMjhhNDIxMGI4ZWZhMCIsInVzZXJfaWQiOjI2NzR9.-cT858-K1vx0r_9kJ3dUBc2HVteCeg3V31cmsVd1vtA",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQ2LCJpYXQiOjE3ODQxNDIzNDYsImp0aSI6ImFmZGVhNjk0ZjRmYzRkNjM5MTlkMTc2ODdmZTQzYmE3IiwidXNlcl9pZCI6MjY3NH0.7dmMxFllaSun2TVtVyb3Nx_UrweRq01ChWjUP9q85HU"
 }
 Request method:	POST
 Request URI:	https://book-club.qa.guru/api/v1/clubs/
@@ -54,14 +139,14 @@ Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
-Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NDk1NDAzLCJpYXQiOjE3ODM4OTA2MDMsImp0aSI6IjJhMTc5NDI3MjIyYjQ4NjRiZmM3OTg4NWNhNGRlMGNkIiwidXNlcl9pZCI6MjY3NH0.dFHDEwWNpwOcbNxAiYzDfzUF3-NoE62V1DyHNMt4xFM
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQ2LCJpYXQiOjE3ODQxNDIzNDYsImp0aSI6ImFmZGVhNjk0ZjRmYzRkNjM5MTlkMTc2ODdmZTQzYmE3IiwidXNlcl9pZCI6MjY3NH0.7dmMxFllaSun2TVtVyb3Nx_UrweRq01ChWjUP9q85HU
 				Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "bookTitle": "NEWbookTitle5604",
+    "bookTitle": "NEWbookTitle5206",
     "bookAuthors": "NEWbookAuthors",
     "publicationYear": 1990,
     "description": "NEWdescription",
@@ -69,7 +154,7 @@ Body:
 }
 HTTP/1.1 201 Created
 Server: nginx/1.24.0 (Ubuntu)
-Date: Sun, 12 Jul 2026 21:10:04 GMT
+Date: Wed, 15 Jul 2026 19:05:47 GMT
 Content-Type: application/json; charset=utf-8
 Content-Length: 281
 Connection: keep-alive
@@ -81,8 +166,8 @@ Referrer-Policy: same-origin
 Cross-Origin-Opener-Policy: same-origin
 
 {
-    "id": 881,
-    "bookTitle": "NEWbookTitle5604",
+    "id": 954,
+    "bookTitle": "NEWbookTitle5206",
     "bookAuthors": "NEWbookAuthors",
     "publicationYear": 1990,
     "description": "NEWdescription",
@@ -94,8 +179,323 @@ Cross-Origin-Opener-Policy: same-origin
     "reviews": [
         
     ],
-    "created": "2026-07-12T21:10:04.936532Z",
+    "created": "2026-07-15T19:05:47.607900Z",
     "modified": null
+}
+Request method:	PATCH
+Request URI:	https://book-club.qa.guru/api/v1/clubs/954/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=954
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQ2LCJpYXQiOjE3ODQxNDIzNDYsImp0aSI6ImFmZGVhNjk0ZjRmYzRkNjM5MTlkMTc2ODdmZTQzYmE3IiwidXNlcl9pZCI6MjY3NH0.7dmMxFllaSun2TVtVyb3Nx_UrweRq01ChWjUP9q85HU
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "updatePatchBookTitle2146",
+    "bookAuthors": "updatePatchBookAuthors",
+    "publicationYear": 2000,
+    "description": "updatePatchdescription",
+    "telegramChatLink": "https://t.me/ams_simferopolupdatePatch/486865"
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/auth/token/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "qaguru88888",
+    "password": "qaguru123"
+}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 491
+Connection: keep-alive
+Vary: Accept, origin
+Allow: POST, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjIxNTk0OSwiaWF0IjoxNzg0MTQyMzQ5LCJqdGkiOiIzNDY3Y2Q1NWMwMTc0MDdhYmI2MjZmMzY5MjAzMDhlYSIsInVzZXJfaWQiOjI2NzR9.oNk0nh6VevoncdMdoLs1dAC6aj1LTrfTCKvf102pAFE",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQ5LCJpYXQiOjE3ODQxNDIzNDksImp0aSI6ImEzYzFmNTZjNzJiMzQ1OGY4MTdjZDQwMmI0NmRjNjJjIiwidXNlcl9pZCI6MjY3NH0.hrnjdDeGQ2GTeYR_EPiYoxeJ5_rEGuNRYM_8zi8F58Y"
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/clubs/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTQ5LCJpYXQiOjE3ODQxNDIzNDksImp0aSI6ImEzYzFmNTZjNzJiMzQ1OGY4MTdjZDQwMmI0NmRjNjJjIiwidXNlcl9pZCI6MjY3NH0.hrnjdDeGQ2GTeYR_EPiYoxeJ5_rEGuNRYM_8zi8F58Y
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "NEWbookTitle9134",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865"
+}
+HTTP/1.1 201 Created
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 281
+Connection: keep-alive
+Vary: Accept, origin
+Allow: GET, POST, HEAD, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "id": 955,
+    "bookTitle": "NEWbookTitle9134",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865",
+    "owner": 2674,
+    "members": [
+        2674
+    ],
+    "reviews": [
+        
+    ],
+    "created": "2026-07-15T19:05:50.094410Z",
+    "modified": null
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/auth/token/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "qaguru88888",
+    "password": "qaguru123"
+}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 491
+Connection: keep-alive
+Vary: Accept, origin
+Allow: POST, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjIxNTk1MSwiaWF0IjoxNzg0MTQyMzUxLCJqdGkiOiIzNDdhOGIwZGIzYjg0YzdlODliYzNmMzcwNTU1OTNiMyIsInVzZXJfaWQiOjI2NzR9.YM9sqBGMdm0J7lpqd7z34EyUGdtq8x2rEVSQd7dQY38",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTUxLCJpYXQiOjE3ODQxNDIzNTEsImp0aSI6ImYxZjA3MzBlZmExNTRlZTE5N2U2ZjQ1NWI4ODIwYmFmIiwidXNlcl9pZCI6MjY3NH0.ymnRGAEvCbc1EF4Hiw4IK0UvNNqoMvV-g1gFm1vOSxM"
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/clubs/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTUxLCJpYXQiOjE3ODQxNDIzNTEsImp0aSI6ImYxZjA3MzBlZmExNTRlZTE5N2U2ZjQ1NWI4ODIwYmFmIiwidXNlcl9pZCI6MjY3NH0.ymnRGAEvCbc1EF4Hiw4IK0UvNNqoMvV-g1gFm1vOSxM
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "NEWbookTitle0011",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865"
+}
+HTTP/1.1 201 Created
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 281
+Connection: keep-alive
+Vary: Accept, origin
+Allow: GET, POST, HEAD, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "id": 956,
+    "bookTitle": "NEWbookTitle0011",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865",
+    "owner": 2674,
+    "members": [
+        2674
+    ],
+    "reviews": [
+        
+    ],
+    "created": "2026-07-15T19:05:51.667443Z",
+    "modified": null
+}
+Request method:	DELETE
+Request URI:	https://book-club.qa.guru/api/v1/clubs/956/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=956
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTUxLCJpYXQiOjE3ODQxNDIzNTEsImp0aSI6ImYxZjA3MzBlZmExNTRlZTE5N2U2ZjQ1NWI4ODIwYmFmIiwidXNlcl9pZCI6MjY3NH0.ymnRGAEvCbc1EF4Hiw4IK0UvNNqoMvV-g1gFm1vOSxM
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://book-club.qa.guru/api/v1/clubs/956/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=956
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTUxLCJpYXQiOjE3ODQxNDIzNTEsImp0aSI6ImYxZjA3MzBlZmExNTRlZTE5N2U2ZjQ1NWI4ODIwYmFmIiwidXNlcl9pZCI6MjY3NH0.ymnRGAEvCbc1EF4Hiw4IK0UvNNqoMvV-g1gFm1vOSxM
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/auth/token/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "qaguru88888",
+    "password": "qaguru123"
+}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:54 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 491
+Connection: keep-alive
+Vary: Accept, origin
+Allow: POST, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjIxNTk1NCwiaWF0IjoxNzg0MTQyMzU0LCJqdGkiOiIxMTY5MWE4YmY2OWI0NDkyOWFlZWEzZWE5MDRkMGQ2MSIsInVzZXJfaWQiOjI2NzR9.STnizxRbuiZKiCfwHwlW-6IrOO7Y_U_85Kv0C_4o9DQ",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTU0LCJpYXQiOjE3ODQxNDIzNTQsImp0aSI6IjFmMjIxMDM5YTIxODQ2YmI5MDc0ODZlZGNjNmIwYzZiIiwidXNlcl9pZCI6MjY3NH0.RP9X2v1c5-eGmovHCPfigU5QbMEMgH7CpVfFuF4pT04"
+}
+Request method:	POST
+Request URI:	https://book-club.qa.guru/api/v1/clubs/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTU0LCJpYXQiOjE3ODQxNDIzNTQsImp0aSI6IjFmMjIxMDM5YTIxODQ2YmI5MDc0ODZlZGNjNmIwYzZiIiwidXNlcl9pZCI6MjY3NH0.RP9X2v1c5-eGmovHCPfigU5QbMEMgH7CpVfFuF4pT04
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "NEWbookTitle9428",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865"
+}
+HTTP/1.1 201 Created
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 15 Jul 2026 19:05:55 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 281
+Connection: keep-alive
+Vary: Accept, origin
+Allow: GET, POST, HEAD, OPTIONS
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{
+    "id": 957,
+    "bookTitle": "NEWbookTitle9428",
+    "bookAuthors": "NEWbookAuthors",
+    "publicationYear": 1990,
+    "description": "NEWdescription",
+    "telegramChatLink": "https://t.me/ams_simferopol/486865",
+    "owner": 2674,
+    "members": [
+        2674
+    ],
+    "reviews": [
+        
+    ],
+    "created": "2026-07-15T19:05:55.342680Z",
+    "modified": null
+}
+Request method:	PUT
+Request URI:	https://book-club.qa.guru/api/v1/clubs/957/
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=957
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NzQ3MTU0LCJpYXQiOjE3ODQxNDIzNTQsImp0aSI6IjFmMjIxMDM5YTIxODQ2YmI5MDc0ODZlZGNjNmIwYzZiIiwidXNlcl9pZCI6MjY3NH0.RP9X2v1c5-eGmovHCPfigU5QbMEMgH7CpVfFuF4pT04
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "bookTitle": "updatePutBookTitle4446",
+    "bookAuthors": "updatePutBookAuthors",
+    "publicationYear": 1999,
+    "description": "updatePutdescription",
+    "telegramChatLink": "https://t.me/ams_simferopolupdatePut/486865"
 }
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
